@@ -1,17 +1,38 @@
-$dark-theme-background-primary: #141414;
-$dark-theme-background-secondary: #1f1f1f;
-$dark-theme-background-third: #333333;
-$dark-theme-color-primary: #fff;
-$dark-theme-color-secondary: #cbf157;
-$dark-theme-toggle-color: #141414;
+$dark-theme-background-primary: linear-gradient(
+  133deg,
+  #1f0000,
+  #090920,
+  #2e0a00,
+  #2e0020
+);
+$dark-theme-background-secondary: rgb(36 30 44 / 90%);
+$dark-theme-background-third: #362b40;
+$dark-theme-background-third-hover: #46334d;
+$dark-theme-color-primary: #f5edf5;
+$dark-theme-color-secondary: #ee61b8;
+$dark-theme-toggle-color: linear-gradient(
+  133deg,
+  #1c0303,
+  #03030d,
+  #160703,
+  #2e0020
+);
 
-$light-theme-background-primary: #f0ecf7;
+$light-theme-background-primary: linear-gradient(
+  133deg,
+  #f0ecf7,
+  #f2badd,
+  #fda5b8,
+  #fbb1cb,
+  #e3d2f9
+);
 $light-theme-background-secondary: #fffdfd;
 $light-theme-background-third: #f0ecf7;
+$light-theme-background-third-hover: #e6ddf2;
 
 $light-theme-color-primary: #000000;
 $light-theme-color-secondary: blue;
-$light-theme-toggle-color: rgb(127, 98, 177);
+$light-theme-toggle-color: linear-gradient(133deg, #ff66c7, #f96282);
 
 :root {
   --blue-text: blue;

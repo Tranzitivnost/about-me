@@ -3,6 +3,7 @@
   border-radius: 10px;
   border: 1px solid;
   padding: 50px 43px;
+  animation: card-appear 500ms ease-out both;
 }
 
 .buttons-box {
@@ -12,6 +13,10 @@
 
 .avatar {
   margin-bottom: 25px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 30%;
+  border-radius: 50%;
 }
 
 .button {
@@ -20,6 +25,55 @@
 
 .link {
   text-decoration: none;
+  animation: link-appear 400ms ease-out both;
+  animation-delay: calc(120ms + var(--link-index, 0) * 60ms);
+  transition: transform 180ms ease-out;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .link:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.link:active {
+  transform: scale(0.98);
+}
+
+@keyframes card-appear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes link-appear {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .link {
+    animation: none;
+  }
+
+  .link {
+    transition: none;
+  }
+
+  .link:hover,
+  .link:active {
+    transform: none;
+  }
 }
 
 .text {

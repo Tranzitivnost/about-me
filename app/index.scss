@@ -11,7 +11,8 @@ body {
       $light-theme-background-third,
       $light-theme-color-primary,
       $light-theme-color-secondary,
-      $light-theme-toggle-color
+      $light-theme-toggle-color,
+      $light-theme-background-third-hover
     );
   }
 
@@ -22,7 +23,8 @@ body {
       $dark-theme-background-third,
       $dark-theme-color-primary,
       $dark-theme-color-secondary,
-      $dark-theme-toggle-color
+      $dark-theme-toggle-color,
+      $dark-theme-background-third-hover
     );
   }
 }

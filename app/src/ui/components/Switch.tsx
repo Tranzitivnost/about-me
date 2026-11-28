@@ -17,7 +17,7 @@ const Switch = ({ onChange, defaultValue, className }: Props) => {
   };
 
   return (
-    <div className={className}>
+    <div className={clsx(styles.appear, className)}>
       <input
         type="checkbox"
         checked={isChecked}

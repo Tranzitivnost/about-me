@@ -44,7 +44,7 @@ const Card = ({
       <Header color="yellow" size="m">
         {location}
       </Header>
-      <Text className={styles["text"]}>{jobRole}.</Text>
+      <Text className={styles["text"]}>{jobRole}</Text>
       <Container
         className={styles["buttons-box"]}
         alignCenter
@@ -53,12 +53,13 @@ const Card = ({
       >
         {links
           .sort((a, b) => Number(a.order) - Number(b.order))
-          .map(item => (
+          .map((item, index) => (
             <Link
               key={item.href}
               target={"_blank"}
               href={item.href}
               className={styles.link}
+              style={{ "--link-index": index } as React.CSSProperties}
             >
               <Button className={styles.button}>{item.label}</Button>
             </Link>
