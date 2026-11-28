@@ -16,7 +16,16 @@
 
   border: none;
   padding: 12px 6px;
+  transition:
+    background-color 180ms ease-out,
+    color 180ms ease-out;
   &:hover {
     cursor: pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
   }
 }

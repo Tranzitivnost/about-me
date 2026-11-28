@@ -1,3 +1,18 @@
+.appear {
+  animation: switch-appear 500ms ease-out 120ms both;
+}
+
+@keyframes switch-appear {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .checkbox {
   opacity: 0;
 }
@@ -13,6 +28,10 @@
   justify-content: space-between;
   align-items: center;
   border: 1px solid #646464;
+}
+
+:global(.current-theme-light) .checkbox-label {
+  border-color: transparent;
 }
 
 .checkbox-label .ball {
@@ -32,4 +51,15 @@
 
 .switch {
   composes: color-toggle-scheme from global;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .appear {
+    animation: none;
+  }
+
+  .checkbox-label,
+  .checkbox-label .ball {
+    transition: none;
+  }
 }
