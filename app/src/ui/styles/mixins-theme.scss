@@ -4,7 +4,8 @@
   $bg-third,
   $color-primary,
   $color-secondary,
-  $color-toggle
+  $color-toggle,
+  $bg-third-hover
 ) {
   .color-scheme-primary {
     background: $bg-primary;
@@ -23,6 +24,9 @@
 
   .color-scheme-third-hover {
     &:hover {
+      @if $bg-third-hover != null {
+        background-color: $bg-third-hover;
+      }
       box-shadow: inset 0px 2px 10px 0px $bg-secondary;
       border: 1px solid $bg-secondary;
     }
